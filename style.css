@@ -32,7 +32,9 @@ h2 { margin: 0; font-size: 1.75rem; font-weight: 500; }
 h3, h4 { margin: 0; font-size: 1.04rem; line-height: 1.4; }
 .affiliation { font-weight: 600; margin: 0; }
 .homepage .intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(9rem, 23vw, 13rem); align-items: center; gap: clamp(1.25rem, 4vw, 2.5rem); }
-.intro-portrait { display: block; width: 100%; height: auto; }
+.intro-portrait { width: 100%; margin: 0; }
+.intro-portrait img { display: block; width: 100%; height: auto; }
+.intro-portrait figcaption { margin-top: .4rem; color: var(--muted); font-size: .75rem; line-height: 1.35; text-align: center; text-wrap: balance; }
 @media (max-width: 40rem) {
   .homepage .intro { grid-template-columns: 1fr; }
   .intro-portrait { width: min(100%, 11rem); }
