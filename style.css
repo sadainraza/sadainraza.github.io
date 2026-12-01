@@ -83,6 +83,10 @@ summary { color: var(--link); cursor: pointer; }
 .homepage { min-height: 55vh; }
 .page-heading { padding-block: clamp(2rem, 5vw, 4rem) 1.25rem; }
 .page-heading h1 { font-size: clamp(2.5rem, 6vw, 3.75rem); }
+.contact-page { text-align: center; padding-bottom: clamp(2.5rem, 7vw, 5rem); }
+.contact-page .contact { max-width: 27rem; margin-inline: auto; }
+.contact-page .contact a { display: inline-block; padding: .35rem .2rem; font-size: 1.125rem; }
+.contact-page .contact p:first-child { margin-bottom: .65rem; }
 nav a[aria-current="page"] { color: var(--ink); font-weight: 650; text-decoration: underline; }
 .research-figure { margin: 1.25rem 0; }
 .research-figure img { display: block; max-width: 100%; height: auto; }
