@@ -11,6 +11,10 @@
     }
   </script>
   <link rel="stylesheet" href="/style.css?v=midnight-2">
+  <style>
+    .cv-pages { display: grid; gap: 1rem; }
+    .cv-pages img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,9 +33,11 @@
   <main class="shell cv" id="main">
     <h1>Curriculum vitae</h1>
     <p><a class="button" href="/CV.pdf" target="_blank" rel="noopener">Open CV (PDF)</a></p>
-    <object class="cv-preview" data="/CV.pdf" type="application/pdf" aria-label="Sadain Raza’s curriculum vitae">
-      <p>Preview unavailable. <a href="/CV.pdf" target="_blank" rel="noopener">Open the CV in a new tab</a>.</p>
-    </object>
+    <div class="cv-pages">
+      <a href="/CV.pdf#page=1" target="_blank" rel="noopener"><img src="/cv/preview-1.png" width="1568" height="2218" alt="Open Sadain Raza’s CV, page 1 of 3 (PDF)"></a>
+      <a href="/CV.pdf#page=2" target="_blank" rel="noopener"><img src="/cv/preview-2.png" width="1568" height="2218" alt="Open Sadain Raza’s CV, page 2 of 3 (PDF)" loading="lazy"></a>
+      <a href="/CV.pdf#page=3" target="_blank" rel="noopener"><img src="/cv/preview-3.png" width="1568" height="2218" alt="Open Sadain Raza’s CV, page 3 of 3 (PDF)" loading="lazy"></a>
+    </div>
   </main>
 
   <footer class="footer">
