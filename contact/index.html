@@ -11,7 +11,7 @@
       history.replaceState(null, "", "/contact/" + location.search + location.hash);
     }
   </script>
-  <link rel="stylesheet" href="/style.css?v=midnight-1">
+  <link rel="stylesheet" href="/style.css?v=midnight-2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -41,14 +41,19 @@
     <div class="shell footer-inner">
       <span>© 2026 Sadain Raza · University of Southampton</span>
       <div class="footer-links">
-        <a href="mailto:s.raza@soton.ac.uk" aria-label="Email Sadain Raza" title="Email">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-        </a>
+        <details class="email-menu">
+          <summary aria-label="Email Sadain Raza" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></summary>
+          <div class="email-panel">
+            <a href="mailto:s.raza@soton.ac.uk">s.raza@soton.ac.uk</a>
+            <button type="button" aria-live="polite" hidden>Copy email address</button>
+          </div>
+        </details>
         <a href="https://www.linkedin.com/in/sadainrazaofficial/" target="_blank" rel="noopener" aria-label="Sadain Raza on LinkedIn" title="LinkedIn">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="4" cy="4" r="2.3"/><path d="M2 8h4v14H2zm7 0h4v2c1-1.6 2.5-2.4 4.4-2.4 3.6 0 4.6 2.4 4.6 6V22h-4v-7.5c0-2-.4-3.3-2.3-3.3S13 12.6 13 14.5V22H9z"/></svg>
         </a>
       </div>
     </div>
   </footer>
+  <script src="/footer-email.js"></script>
 </body>
 </html>

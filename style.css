@@ -29,7 +29,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline
 .wordmark { font: 700 1.3125rem Georgia, serif; color: inherit; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem; }
 nav a { color: #fff; padding: .625rem .75rem; line-height: 1.5; border-radius: 999px; font-weight: 500; text-decoration: none; }
-nav a:hover, .footer-links a:hover { background: rgb(255 255 255 / 12%); }
+nav a:hover, .footer-links > a:hover, .email-menu summary:hover { background: rgb(255 255 255 / 12%); }
 nav a[aria-current="page"] { background: #fff; color: var(--ink); }
 .masthead a:focus-visible, .footer a:focus-visible { outline-color: #fff; }
 @media (min-width: 40.01rem) { html { scroll-padding-top: 4.5rem; } }
@@ -71,7 +71,16 @@ summary { color: var(--link); cursor: pointer; }
 .footer { color: #e2ebf3; background: #03111F; padding-block: 2.25rem; font-size: .9375rem; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.75rem; }
 .footer-links { display: flex; gap: .5rem; }
-.footer-links a { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid rgb(255 255 255 / 45%); border-radius: 50%; color: #fff; }
+.footer-links > a, .email-menu summary { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid rgb(255 255 255 / 45%); border-radius: 50%; color: #fff; }
+.email-menu { position: relative; margin: 0; }
+.email-menu summary { list-style: none; }
+.email-menu summary::-webkit-details-marker { display: none; }
+.email-menu summary:focus-visible { outline-color: white; }
+.email-panel { position: absolute; bottom: calc(100% + .75rem); right: 0; z-index: 2; width: 14rem; padding: 1rem; background: white; color: var(--ink); border: 1px solid var(--line); border-radius: .75rem; box-shadow: 0 4px 20px #03111f33; text-align: center; }
+.email-panel a { user-select: all; }
+.email-panel button { margin-top: .65rem; padding: .5rem .8rem; border: none; border-radius: 2rem; background: #0B2036; color: white; cursor: pointer; font: inherit; }
+.footer .email-panel a:focus-visible { outline-color: var(--ink); }
+@media(max-width:40rem) { .email-panel { right: -4px; transform:translateX(50%); } }
 .footer-links svg { width: 18px; height: 18px; }
 .cv { max-width: 49rem; padding-block: 2.5rem 3rem; }
 .cv h1 { font-size: clamp(2rem, 6vw, 3.25rem); }
