@@ -24,7 +24,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline
   .footer { margin-top: auto; }
 }
 .skip-link { z-index: 6; }
-.masthead { position: sticky; top: 0; z-index: 5; background: #0B2036; color: #fff; }
+.masthead { position: sticky; top: 0; z-index: 5; background: #03111F; color: #fff; }
 .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; min-height: 4rem; }
 .wordmark { font: 700 1.3125rem Georgia, serif; color: inherit; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem; }
