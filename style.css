@@ -1,8 +1,8 @@
 :root {
   color-scheme: light;
-  --ink: #172532;
-  --muted: #4c5c69;
-  --link: #195478;
+  --ink: #1E3852;
+  --muted: #526575;
+  --link: #185477;
   --line: #d9e2e8;
   --wash: #f4f8fa;
 }
@@ -23,7 +23,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline
 .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.15rem; }
 .wordmark { font: 700 1.25rem Georgia, serif; color: var(--ink); text-decoration: none; }
 nav, .intro-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.3rem; }
-nav a { text-decoration: none; }
+nav a { color: var(--ink); text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .intro { padding: clamp(2rem, 5vw, 4rem); margin-block: clamp(1.25rem, 4vw, 2.75rem); background: var(--wash); border-top: 3px solid var(--link); }
 h1, h2 { font-family: Georgia, serif; line-height: 1.13; }
