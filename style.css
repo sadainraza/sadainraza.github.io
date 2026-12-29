@@ -24,7 +24,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline
   .footer { margin-top: auto; }
 }
 .skip-link { z-index: 6; }
-.masthead { position: sticky; top: 0; z-index: 5; background: var(--ink); color: #fff; }
+.masthead { position: sticky; top: 0; z-index: 5; background: #0B2036; color: #fff; }
 .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; min-height: 4rem; }
 .wordmark { font: 700 1.3125rem Georgia, serif; color: inherit; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem; }
@@ -68,7 +68,7 @@ summary { color: var(--link); cursor: pointer; }
 .presentation-list li + li { margin-top: .15rem; }
 .courses { padding-left: 1.2rem; margin: .4rem 0 0; }
 .courses li + li { margin-top: .3rem; }
-.footer { color: #e2ebf3; background: #142B40; padding-block: 2.25rem; font-size: .9375rem; }
+.footer { color: #e2ebf3; background: #03111F; padding-block: 2.25rem; font-size: .9375rem; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.75rem; }
 .footer-links { display: flex; gap: .5rem; }
 .footer-links a { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid rgb(255 255 255 / 45%); border-radius: 50%; color: #fff; }
